@@ -1,0 +1,6 @@
+{
+  "name": "RetailX AI — Premium Intelligent Retail Platform",
+  "description": "A high-fidelity side-by-side retail e-commerce storefront and admin control panel, with real-time state synchronization, bulk pricing tiers, search autosuggestions, interactive fulfillment flows, and rule-based forecasting insights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
